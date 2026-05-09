@@ -15,6 +15,10 @@
 /auth.json
 /node_modules
 /public/build
+<<<<<<< HEAD
+/public/fonts-manifest.dev.json
+=======
+>>>>>>> fe9d5ec9164b693f77b69945f5fccdd92251c8cd
 /public/hot
 /public/storage
 /storage/*.key

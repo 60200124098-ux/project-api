@@ -6,9 +6,13 @@
 
         <title>{{ config('app.name', 'Laravel') }}</title>
 
+<<<<<<< HEAD
+        @fonts
+=======
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
         <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
+>>>>>>> fe9d5ec9164b693f77b69945f5fccdd92251c8cd
 
         <!-- Styles / Scripts -->
         @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))

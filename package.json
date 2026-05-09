@@ -9,7 +9,11 @@
     "devDependencies": {
         "@tailwindcss/vite": "^4.0.0",
         "concurrently": "^9.0.1",
+<<<<<<< HEAD
+        "laravel-vite-plugin": "^3.1",
+=======
         "laravel-vite-plugin": "^3.0.0",
+>>>>>>> fe9d5ec9164b693f77b69945f5fccdd92251c8cd
         "tailwindcss": "^4.0.0",
         "vite": "^8.0.0"
     }

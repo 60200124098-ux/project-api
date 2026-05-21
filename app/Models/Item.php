@@ -8,12 +8,8 @@ class Item extends Model
 {
     protected $fillable = [
         'name',
-        'stock',
+        'quantity',
+        'price',
         'category_id'
     ];
-
-    public function category()
-    {
-        return $this->belongsTo(Category::class);
-    }
 }
